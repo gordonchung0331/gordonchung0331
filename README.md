@@ -6,7 +6,7 @@ I use Python and analytical methods to support decisions under resource, time an
 
 ## Selected projects
 
-### Optimizing Human–AI Question-Answering Workflows
+### [Optimizing Human–AI Question-Answering Workflows](https://github.com/gordonchung0331/human-ai-qa-workflow-optimization)
 Implemented a two-stage mixed-integer linear programming model in Python to allocate AI workflows and human review under budget, review-time, deadline and answer-release risk constraints. In group simulation across 200 HotpotQA questions and 42 candidate workflows, solver routing achieved a 35.82% valid answer release rate, compared with 32.88% for a best-model-first baseline.
 
 ### Tail-Risk Portfolio Optimization
